@@ -1,4 +1,4 @@
-package com.example.first_assignment
+package com.example.second_assignment
 
 import io.flutter.embedding.android.FlutterActivity
 
