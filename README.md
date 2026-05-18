@@ -1,7 +1,7 @@
 # CRUD_API_Bloc
-# RecipeFlow
+# Home Kitchen Recipe Book
 
-RecipeFlow is a Flutter-based Recipe Manager application developed for Assignment 2.
+Home Kitchen Recipe Book is a Flutter-based Recipe Manager application developed for Assignment 2.
 
 The project demonstrates full CRUD (Create, Read, Update, Delete) functionality using:
 
@@ -142,25 +142,28 @@ flutter run
 ## Screenshots
 
 ### Splash Screen
-(Add screenshot)
+<img src="assets/images/splash.png" width="300"/>
 
 ### Home Screen
-(Add screenshot)
+<img src="assets/images/home.png" width="300"/>
 
 ### Add Recipe Screen
-(Add screenshot)
+<img src="assets/images/add_recipe.png" width="300"/>
 
 ### Edit Recipe Screen
-(Add screenshot)
+<img src="assets/images/edit_recipe.png" width="300"/>
 
 ### Detail Screen
-(Add screenshot)
+<img src="assets/images/detail.png" width="300"/>
 
 ### Saved Screen
-(Add screenshot)
+<img src="assets/images/saved.png" width="300"/>
 
 ### Profile Screen
-(Add screenshot)
+<img src="assets/images/profile.png" width="300"/>
+
+### delete screen
+<img src="assets/images/delete.png" width="300"/>
 
 ---
 
